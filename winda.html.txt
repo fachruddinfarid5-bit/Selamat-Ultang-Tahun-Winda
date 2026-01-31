@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Selamat Ulang Tahun Winda 💗</title>
+
+<style>
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background:linear-gradient(135deg,#ff5f9e,#ffc1d9);
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+  color:#fff;
+}
+
+.card{
+  background:rgba(255,192,203,0.25);
+  backdrop-filter:blur(12px);
+  border-radius:25px;
+  padding:32px;
+  max-width:420px;
+  text-align:center;
+  box-shadow:0 15px 35px rgba(255,105,180,0.4);
+  animation:fadeIn 2s ease;
+  position:relative;
+  z-index:2;
+}
+
+.photo{
+  width:155px;
+  height:155px;
+  border-radius:50%;
+  object-fit:cover;
+  border:5px solid #ff9acb;
+  margin-bottom:15px;
+}
+
+h1{
+  font-size:2.1em;
+  margin:5px 0;
+  color:#fff;
+}
+
+h2{
+  font-weight:normal;
+  margin-bottom:12px;
+  color:#ffe6f1;
+}
+
+p{
+  font-size:1em;
+  line-height:1.8;
+  color:#fff;
+}
+
+.heart{
+  font-size:2.6em;
+  animation:pulse 1.4s infinite;
+  margin:10px 0;
+}
+
+.signature{
+  margin-top:22px;
+  font-style:italic;
+  color:#ffe6f1;
+}
+
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(30px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.25);}
+  100%{transform:scale(1);}
+}
+
+/* LOVE JATUH PINK */
+.love{
+  position:fixed;
+  top:-10px;
+  color:#ff2f92;
+  font-size:20px;
+  animation:fall linear infinite;
+  z-index:1;
+}
+
+@keyframes fall{
+  to{
+    transform:translateY(110vh);
+    opacity:0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- MUSIK -->
+<audio autoplay loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+
+  <img src="winda.jpg" alt="Winda" class="photo">
+
+  <h1>Selamat Ulang Tahun 🎉</h1>
+  <h2>Winda 💗</h2>
+
+  <div class="heart">💖</div>
+
+  <p>
+    Hari ini adalah hari yang sangat istimewa,  
+    karena pada <b>2 Februari 2006</b>  
+    lahirlah seorang wanita yang begitu  
+    <b>cantik</b>, <b>baik hati</b>,  
+    <b>lucu</b>, dan <b>menggemaskan</b>.
+  </p>
+
+  <p>
+    Semoga setiap langkahmu selalu dipenuhi kebahagiaan,  
+    senyummu selalu indah,  
+    dan semua impianmu perlahan menjadi nyata.
+  </p>
+
+  <p>
+    Tetaplah menjadi Winda yang aku kagumi 🤍
+  </p>
+
+  <div class="signature">
+    — Dari seseorang yang tulus menyayangimu 💕
+  </div>
+
+</div>
+
+<script>
+function createLove(){
+  const love=document.createElement("div");
+  love.className="love";
+  love.innerHTML="💗";
+  love.style.left=Math.random()*100+"vw";
+  love.style.animationDuration=(3+Math.random()*3)+"s";
+  love.style.fontSize=(16+Math.random()*22)+"px";
+  document.body.appendChild(love);
+
+  setTimeout(()=>{
+    love.remove();
+  },6000);
+}
+
+setInterval(createLove,280);
+</script>
+
+</body>
+</html>
